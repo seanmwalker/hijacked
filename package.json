@@ -8,11 +8,11 @@
   },
   "main": "index.js",
   "scripts": {
-    "test": "jest --coverage"
+    "test": "node --test --experimental-test-coverage"
   },
   "author": "Sean M. Walker",
   "license": "BSD",
-  "devDependencies": {
-    "jest": "~29.7.0"
+  "engines": {
+    "node": ">=20.0.0"
   }
 }

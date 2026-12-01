@@ -4,7 +4,7 @@ Have you ever wanted to override a dependency that is used by an NPM module that
 Well, here you go. This is a very small library that enables you to override any npm required module that your target module is depending on. All you need to do is to hijack the intended module before your target module requires in the module you want to hijack. This is for entire NPM modules only. If you only want to hijack a child function on a module, look at  <a href='https://github.com/arunoda/horaa'>Horaa</a>, as it seems to do that very well.
 
 ##Note
-Please ensure that you have mocha installed globally if you plan to run the unit tests for this project. 
+This project has no dependencies. The unit tests use Node's built-in test runner (Node 20 or newer). Run them with `npm test`.
 
 ##Usage
 
